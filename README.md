@@ -1,6 +1,6 @@
-# visual-positioning-gnss-interference
+# Application_of_Visual_Place_Recognition_for_Vehicle_Positioning_in_a_Rural_Environment
 Visual Place Recognition for vehicle positioning in GNSS-denied rural environments using deep learning.
-# Visual Positioning under GNSS Interference
+# Application of Visual Place Recognition for Vehicle Positioning in a Rural Environment
 
 **Visual Place Recognition for Vehicle Positioning in GNSS-Denied Rural Environments**
 

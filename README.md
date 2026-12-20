@@ -1,8 +1,5 @@
 # Application of Visual Place Recognition for Vehicle Positioning in a Rural Environment
 Visual Place Recognition for vehicle positioning in GNSS-denied rural environments using deep learning.
-# Application of Visual Place Recognition for Vehicle Positioning in a Rural Environment
-
-**Visual Place Recognition for Vehicle Positioning in GNSS-Denied Rural Environments**
 
 ## Overview
 

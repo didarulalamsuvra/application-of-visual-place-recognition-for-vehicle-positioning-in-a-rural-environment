@@ -133,14 +133,20 @@ This repository contains selected implementation notebooks, data preparation pro
 
 The original datasets and pretrained model weights are not included. Refer to the thesis and relevant benchmark resources for dataset and model information.
 
-## Thesis
+## Thesis Reference
 
-**Visual Positioning under GNSS Interference**
+**Official Thesis Title:** Application of Visual Place Recognition for Vehicle Positioning in a Rural Environment
 
-Master's Thesis  
-University of Vaasa, Finland (2025)
+**Degree:** Master of Science in Computing Sciences
 
-[Read the full thesis – University of Vaasa](https://urn.fi/URN:NBN:fi-fe20251208115610)
+**University:** University of Vaasa, Finland
+
+**Year:** 2025
+
+**Official Thesis Repository:**
+
+[Read the full Master's Thesis – University of Vaasa](https://urn.fi/URN:NBN:fi-fe20251208115610)
+
 
 ## Author
 
